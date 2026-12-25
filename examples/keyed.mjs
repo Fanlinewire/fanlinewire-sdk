@@ -9,7 +9,7 @@
  * public snapshot flow is affected), then prints what the keyless snapshot in
  * examples/quickstart.mjs already covers.
  *
- * Keys:  https://fanlinewire.com/#getkey     Free 100 req/day · Basic $29/mo
+ * Keys:  https://fanlinewire.com/#getkey     Free 100 req/day · Basic $99/mo
  *        1,000 req/day · Full $149/mo 30 req/sec + the push WebSocket
  *
  * Metering, in this script: `me()` and `health()` are unmetered, so calling
@@ -62,7 +62,7 @@ async function main() {
     printTable(
       [
         ['Free', '$0', '100 req/day', 'REST discovery only'],
-        ['Basic', '$29/month', '1,000 req/day', 'REST discovery only'],
+        ['Basic', '$99/month', '1,000 req/day', 'REST discovery only'],
         ['Full', '$149/month', '30 req/sec, no daily cap', 'REST + push WebSocket'],
       ],
       ['Plan', 'Price', 'REST ceiling', 'Transport'],
